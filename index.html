@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    
+    <div class="dashboard">
+        <aside class="sidebar">
+            <div class="window-controls">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Account</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Activity</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-microphone-lines"></i>
+                    <span>Podcast</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-regular fa-message"></i>
+                    <span>Message</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-palette"></i>
+                    <span>Themes</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Setting</span>
+                </a>
+            </nav>
+
+            <a href="#" class="logout-btn">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span>Logout</span>
+            </a>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-nav">
+                <div class="tabs">
+                    <a href="#" class="tab active">Discover</a>
+                    <a href="#" class="tab">Popular</a>
+                    <a href="#" class="tab">Latest</a>
+                    <a href="#" class="tab">Trending</a>
+                </div>
+                <div class="search-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" placeholder="Search songs here">
+                </div>
+                <button class="filter-btn">
+                    <i class="fa-solid fa-sliders"></i>
+                </button>
+            </header>
+
+            <section class="popular-artist">
+                <div class="section-header">
+                    <h2>Popular Artist</h2>
+                    <div class="nav-arrows">
+                        <button><i class="fa-solid fa-chevron-left"></i></button>
+                        <button><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="artist-list">
+                    <div class="artist"><img src="https://ui-avatars.com/api/?name=M&background=random" alt="Artist"><p>Makkonen</p></div>
+                    <div class="artist"><img src="https://ui-avatars.com/api/?name=S&background=random" alt="Artist"><p>Selina</p></div>
+                    <div class="artist"><img src="https://ui-avatars.com/api/?name=4&background=random" alt="Artist"><p>4SOS</p></div>
+                    <div class="artist"><img src="https://ui-avatars.com/api/?name=S&background=random" alt="Artist"><p>Smoker</p></div>
+                    <div class="artist"><img src="https://ui-avatars.com/api/?name=I&background=random" alt="Artist"><p>Industry</p></div>
+                    <div class="artist"><img src="https://ui-avatars.com/api/?name=A&background=random" alt="Artist"><p>Akhon</p></div>
+                    <div class="artist"><img src="https://ui-avatars.com/api/?name=Z&background=random" alt="Artist"><p>Zayn</p></div>
+                </div>
+            </section>
+
+            <section class="trendy-songs">
+                <div class="section-header">
+                    <h2>Trendy Songs</h2>
+                    <div class="nav-arrows">
+                        <button><i class="fa-solid fa-chevron-left"></i></button>
+                        <button><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="cards-container">
+                    <div class="song-card">
+                        <img src="men.webp" alt="Cover">
+                        <div class="card-info">
+                            <div>
+                                <h3>The Weekend</h3>
+                                <p>Starboy</p>
+                            </div>
+                            <i class="fa-solid fa-heart active-heart"></i>
+                        </div>
+                    </div>
+                    <div class="song-card">
+                        <img src="gta.jpg" alt="Cover">
+                        <div class="card-info">
+                            <div>
+                                <h3>Havana</h3>
+                                <p>Camila Cabello</p>
+                            </div>
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="song-card">
+                        <img src="cs2.jpg" alt="Cover">
+                        <div class="card-info">
+                            <div>
+                                <h3>DJ Shake</h3>
+                                <p>Lean On</p>
+                            </div>
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="recently-played">
+                <div class="section-header">
+                    <h2>Recently Played</h2>
+                    <div class="nav-arrows">
+                        <button><i class="fa-solid fa-chevron-left"></i></button>
+                        <button><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="recent-container">
+                    <div class="large-cover">
+                        <img src="https://picsum.photos/id/60/250/250" alt="Starboy Cover">
+                        <button class="play-btn-large"><i class="fa-solid fa-play"></i></button>
+                    </div>
+                    <div class="playlist">
+                        <div class="playlist-item">
+                            <img src="https://picsum.photos/id/70/40/40" alt="Thumb">
+                            <div class="song-details">
+                                <h4>Pillow Talk</h4>
+                                <p>Zayn Malik</p>
+                            </div>
+                            <div class="waveform blue">||||||||</div>
+                            <button class="play-btn-small"><i class="fa-solid fa-play"></i></button>
+                        </div>
+                        <div class="playlist-item">
+                            <img src="https://picsum.photos/id/80/40/40" alt="Thumb">
+                            <div class="song-details">
+                                <h4>Theme Song</h4>
+                                <p>Demon Slayer</p>
+                            </div>
+                            <div class="waveform purple">||||||||</div>
+                            <button class="play-btn-small"><i class="fa-solid fa-play"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <aside class="right-sidebar">
+            <div class="friends-activity">
+                <div class="header-row">
+                    <div>
+                        <h2>Friends Activity</h2>
+                        <p class="subtitle">250 Friends</p>
+                    </div>
+                    <i class="fa-solid fa-user-group"></i>
+                </div>
+                
+                <div class="friend-list">
+                    <div class="friend-item">
+                        <img src="https://ui-avatars.com/api/?name=GH&background=random" alt="Friend">
+                        <div class="friend-info">
+                            <h4>Guy Hawkins</h4>
+                            <p>Listening to Sam Smith</p>
+                        </div>
+                        <div class="waveform-small cyan">||||</div>
+                    </div>
+                    <div class="friend-item">
+                        <img src="https://ui-avatars.com/api/?name=JW&background=random" alt="Friend">
+                        <div class="friend-info">
+                            <h4>Jenny Wilson</h4>
+                            <p>Listening to Coldplay</p>
+                        </div>
+                        <div class="waveform-small green">||||</div>
+                    </div>
+                    <div class="friend-item">
+                        <img src="https://ui-avatars.com/api/?name=BC&background=random" alt="Friend">
+                        <div class="friend-info">
+                            <h4>Bessie Cooper</h4>
+                            <p>Listening to Zayn Malik</p>
+                        </div>
+                        <div class="waveform-small yellow">||||</div>
+                    </div>
+                    <div class="friend-item">
+                        <img src="https://ui-avatars.com/api/?name=KM&background=random" alt="Friend">
+                        <div class="friend-info">
+                            <h4>Kathryn Murphy</h4>
+                            <p>Listening to Linkin Park</p>
+                        </div>
+                        <div class="waveform-small red">||||</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="player-card">
+                <img src="https://picsum.photos/id/90/300/300" alt="Now Playing Artist" class="player-bg">
+                <div class="player-overlay">
+                    <div class="player-info">
+                        <h3>Monday Morning Preacher</h3>
+                        <p>Preacher Podcast ep11</p>
+                    </div>
+                    <div class="progress-container">
+                        <span class="time">15:20</span>
+                        <div class="progress-bar">
+                            <div class="progress"></div>
+                            <div class="progress-handle"></div>
+                        </div>
+                        <span class="time">22:45</span>
+                    </div>
+                    <div class="player-controls">
+                        <button><i class="fa-solid fa-backward-step"></i></button>
+                        <button class="play-pause"><i class="fa-solid fa-play"></i></button>
+                        <button><i class="fa-solid fa-forward-step"></i></button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+</body>
+</html>
